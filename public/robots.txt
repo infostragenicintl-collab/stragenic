@@ -1,0 +1,9 @@
+# Stragenic Clinic International — https://stragenicclinic.com
+# One directive block is enough: every major crawler, including Googlebot,
+# Bingbot, Twitterbot and facebookexternalhit, obeys "User-agent: *".
+# The redundant per-bot blocks that used to sit here only risked drifting
+# out of sync with this file's real intent.
+
+User-agent: *
+Allow: /
+Sitemap: https://stragenicclinic.com/sitemap.xml
